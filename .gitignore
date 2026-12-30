@@ -1,0 +1,29 @@
+# Conteúdo pesado e artefatos locais
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.psd
+*.zip
+*.exe
+*.msi
+
+# Segredos e ambiente
+.env
+.env.*
+*.pem
+*.key
+
+# Dependências e builds
+node_modules/
+dist/
+build/
+out/
+
+# Sistemas operacionais e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/

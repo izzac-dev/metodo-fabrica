@@ -1,0 +1,4 @@
+id,bloco,angulo,tema,formato,arquivo,duracao_s,data_publicacao,plataforma,views,retencao_15s,hook_rate,cliques,status,proximo_teste
+H001,H,PERDA,AULAS,VERTICAL,H001_PERDA_AULAS_VERTICAL.mp4,,,,,,,,ativo,
+B001,B,PROVA,AULAS,VERTICAL,B001_PROVA_AULAS_VERTICAL.mp4,,,,,,,,ativo,
+C001,C,URGENCIA,AULAS,VERTICAL,C001_URGENCIA_AULAS_VERTICAL.mp4,,,,,,,,ativo,
